@@ -1,3 +1,5 @@
+This seems to have been solved in Jupyter 7.0.6 (or maybe even 7.x) and the steps described below are no longer necessary as widgets states are saved automatically (there is an option under Settings --> Save Widget State Automatically)
+
 Every time we change a notebook example that uses widgets. We need to perform the following steps to save the widget state.
 
 1. Clear cell output
